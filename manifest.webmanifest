@@ -1,0 +1,35 @@
+{
+ "id": "./",
+ "name": "श्रीविद्या कोविद कक्षाः",
+ "short_name": "कोविद कक्षाः",
+ "description": "కోవిద తరగతులు, అంశాల వారీగా వినడానికి",
+ "lang": "sa",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d1f42",
+ "theme_color": "#081631",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

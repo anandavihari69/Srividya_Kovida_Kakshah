@@ -4,7 +4,7 @@
 <meta name="claude:search" content="A listening site of Sanskrit Kovida exam class recordings, arranged by topic. Pick a topic, press play and the parts continue one after another; search, speed and remembered place are included. Navy page with a lotus and gold lettering, like a podcast or audiobook player.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Kovida Sanskrit classes by Śrīvidyā Pañcāgnula, arranged by topic, to listen to.">
-<meta property="og:title" content="श्रीविद्या कोविद कक्षाः"><meta property="og:description" content="కోవిద తరగతులు, అంశాల వారీగా వినడానికి"><meta property="og:type" content="website"><meta property="og:url" content="https://anandavihari69.github.io/Srividya_Kovida_Kakshah/"><meta property="og:image" content="https://anandavihari69.github.io/Srividya_Kovida_Kakshah/share.png">
+<meta property="og:title" content="श्रीविद्या कोविद कक्षाः"><meta property="og:description" content="కోవిద తరగతులు, అంశాల వారీగా వినడానికి"><meta property="og:type" content="website"><meta property="og:url" content="https://anandavihari69.github.io/Srividya_Kovida_Kakshah/"><meta property="og:image" content="https://anandavihari69.github.io/Srividya_Kovida_Kakshah/share.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#081631"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="कोविद कक्षाः"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1f42'/%3E%3Cpath d='M12 9v14l11-7z' fill='%23e8c77a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Mandali&family=Mukta:wght@400;600&display=swap">
 <style>
@@ -14,7 +14,7 @@
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);color-scheme:dark;overflow-x:clip;padding-bottom:40px}
 body.on{padding-bottom:190px}
-button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;background:none;border:0}
 :focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 [hidden]{display:none!important}
 .in{max-width:1160px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
@@ -23,8 +23,8 @@ header .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);ali
 h1{font:400 clamp(34px,5.6vw,60px)/1.2 var(--sk);margin:12px 0 10px;text-wrap:balance}
 header p{margin:0 0 6px;max-width:46ch;color:var(--soft);font-size:17px}#who b{display:block;font:400 clamp(24px,3vw,30px)/1.35 var(--sk);color:var(--gold)}#who{margin-bottom:12px}
 header svg{display:block;width:100%;max-height:360px}
-.go{display:inline-flex;align-items:center;gap:10px;min-height:52px;margin:16px 0 26px;padding:8px 24px 8px 18px;border-radius:26px;background:var(--gold);color:#13203c;font-weight:600;font-size:17px;text-align:start}
-.go svg{width:22px;flex:none}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 24px 8px 18px;border-radius:26px;background:var(--gold);color:#13203c;font-weight:600;font-size:17px;text-align:start}
+.act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0 26px}#ins{min-height:52px;padding:8px 20px;border:1px solid var(--gold);border-radius:26px;color:var(--gold)}#how{color:var(--ink);background:var(--lift);border-radius:12px;padding:12px 16px;margin:-10px 0 24px}.go svg{width:22px;flex:none}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .in{display:flex;gap:12px;align-items:center;padding-block:10px}
 #q{flex:1;height:46px;padding:0 16px;border-radius:23px;border:1px solid var(--line);background:var(--deep);font-size:16px}
@@ -47,7 +47,7 @@ summary b{display:block;font:400 21px/1.4 var(--sk)}summary small,.r small{color
 .rows{padding:0 0 14px 32px}
 h3{font:400 18px var(--sk);color:var(--pink);margin:16px 0 4px}h3 small{font:15px var(--ui);color:var(--soft);margin-inline-start:8px}
 .r{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-radius:10px}
-.r:hover{background:var(--lift)}.r.cur{background:var(--lift)}
+@media(hover:hover){.r:hover{background:var(--lift)}}.r.cur{background:var(--lift)}
 .r>button{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:start;padding:9px 10px 9px 6px;min-height:56px;border-radius:10px}
 .pi{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--gold)}
 .pi svg{width:16px}.cur .pi{background:var(--gold);color:#13203c}.done .pi{color:var(--pink)}
@@ -55,26 +55,32 @@ h3{font:400 18px var(--sk);color:var(--pink);margin:16px 0 4px}h3 small{font:15p
 .r .d{color:var(--soft);font-size:14px;text-align:end;white-space:nowrap}
 .dl{width:44px;height:44px;display:grid;place-items:center;color:var(--soft)}.dl:hover{color:var(--gold)}.dl svg{width:19px}
 #none{padding:30px 0;font-size:18px}
+#more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}#more a{display:flex;flex-direction:column;gap:6px;height:100%;padding:18px;border-radius:14px;background:var(--lift);color:var(--ink);text-decoration:none}#more a svg{width:30px;color:var(--pink)}#more b{font:400 22px/1.35 var(--sk)}#more span{color:#ccd5e6}#more i{font-style:normal;color:var(--gold);margin-top:auto;padding-top:6px;overflow-wrap:anywhere}@media(hover:hover){#more a:hover{background:var(--line)}}
 footer{border-top:1px solid var(--line);margin-top:20px;padding-block:22px;color:var(--soft)}footer p{margin:4px 0;max-width:70ch}footer a{color:var(--gold)}
 #pl{position:fixed;inset:auto 0 0;z-index:9;background:var(--lift);border-top:2px solid var(--gold);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
 #pl .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:center}
 #pt{font:19px/1.35 var(--sk);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #ps{color:var(--soft);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bt{display:flex;align-items:center;gap:2px}.bt button{padding:0;flex:none;min-width:46px;height:46px;border-radius:23px;display:grid;place-items:center}.bt button:hover{background:var(--line)}
-.bt svg{width:20px}.bt #pp{width:54px;height:54px;background:var(--gold);color:#13203c;margin-inline:6px}.bt #pp svg{width:24px}
+.bt svg{width:20px}.bt #pp{width:54px;height:54px;border-radius:50%;background:var(--gold);color:#13203c;margin-inline:6px}.bt #pp svg{width:24px}
 .sk{grid-column:1/-1;display:flex;gap:12px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
 .sk input{flex:1;height:28px;accent-color:var(--gold);margin:0}
 #er{grid-column:1/-1;margin:0;color:#ffc2cf}
-@media(max-width:820px){.main{display:block;padding-top:0}
- nav{position:static;display:flex;max-height:none;overflow-x:auto;gap:8px;padding:14px 0 18px}nav a{flex:none;border:1px solid var(--line);border-radius:22px;padding:7px 14px;font-size:17px}}
-@media(max-width:600px){header .in{grid-template-columns:minmax(0,1fr);gap:0;padding-top:0}header svg.art{order:-1;height:180px}h1{margin-top:4px}
- .rows{padding-left:0}#pl .in{grid-template-columns:minmax(0,1fr)}.bt{justify-content:space-between}.lang button{padding:0 11px}summary{gap:8px;grid-template-columns:16px minmax(0,1fr) auto}.all{padding:0 12px}}
+@media(max-width:820px){html{scroll-padding-top:136px}.main{display:block;padding-top:0}
+ nav{position:sticky;top:66px;z-index:4;background:var(--bg);display:flex;max-height:none;overflow-x:auto;gap:8px;margin-inline:calc(-1*clamp(16px,4vw,40px));padding:10px clamp(16px,4vw,40px);margin-bottom:14px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+ nav a{flex:none;border:1px solid var(--line);border-radius:22px;padding:7px 14px;font-size:17px}}
+@media(max-width:600px){header .in{grid-template-columns:minmax(0,1fr);gap:0;padding-top:8px}header svg.art{order:-1;height:150px}h1{margin:4px 0 6px}#who{margin-bottom:8px}.act{margin:14px 0 20px}
+ .bar .in{gap:8px}.lang button{padding:0 11px}.rows{padding-left:0}summary{gap:8px;grid-template-columns:16px minmax(0,1fr) auto}.all{padding:0 12px}
+ .r{margin-inline:-6px}.r>button{gap:10px;padding-inline:6px}.dl{width:46px;height:52px}
+ #pl{padding-top:8px}#pl .in{grid-template-columns:minmax(0,1fr)}.bt{justify-content:space-between}.sk{grid-row:2}.sk input{height:36px}body.on{padding-bottom:210px}}
+@media(max-height:500px){.main{display:block;padding-top:0}nav{display:flex;max-height:none;overflow-x:auto;gap:8px;padding:10px 0}nav a{flex:none;border:1px solid var(--line);border-radius:22px;padding:7px 14px}.bar,nav{position:static}html{scroll-padding-top:10px}header svg.art{height:150px}
+ #pl{padding:4px 0}#pl .in{grid-template-columns:minmax(0,1fr) auto;gap:0 16px}.sk{grid-row:auto}.sk input{height:26px}.bt button{height:42px}.bt #pp{width:44px;height:44px}.bt #pp svg{width:20px}body.on{padding-bottom:110px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header><div class="in"><div>
 <h1>श्रीविद्या कोविद कक्षाः</h1>
 <p id="who"></p><p id="lead"></p>
-<button class="go" id="go"></button></div>
+<div class="act"><button class="go" id="go" type="button"></button><button id="ins" type="button" hidden></button></div><p id="how" role="status" hidden></p></div>
 <svg class="art" viewBox="0 0 480 360" aria-hidden="true">
 <g fill="none" stroke="#e8c77a" stroke-width="2.5" stroke-linecap="round"><path opacity=".9" d="M170 150a80 80 0 0 1 140 0"/><path opacity=".65" d="M132 132a122 122 0 0 1 216 0"/><path opacity=".42" d="M94 114a164 164 0 0 1 292 0"/></g>
 <ellipse cx="240" cy="318" rx="215" ry="34" fill="#16305f"/><ellipse cx="240" cy="318" rx="150" ry="21" fill="#23457f"/>
@@ -84,14 +90,14 @@ footer{border-top:1px solid var(--line);margin-top:20px;padding-block:22px;color
 <path d="M240 312c-34-46-36-126 0-180 36 54 34 134 0 180Z" fill="#fde3e6"/><path d="M240 312V132c36 54 34 134 0 180Z" fill="#f8bccb"/></g>
 <path d="M229 212v44l36-22z" fill="#0d1f42"/></svg></div></header>
 <div class="bar"><div class="in"><input id="q" type="search" autocomplete="off"><div class="lang"><button id="lt" type="button">తెలుగు</button><button id="le" type="button">English</button></div></div></div>
-<div class="in main"><nav id="nav"></nav><main id="list"></main></div>
+<div class="in main"><nav id="nav"></nav><div><main id="list"></main><section id="more"></section></div></div>
 <footer><div class="in" id="foot"></div></footer>
 <div id="pl" hidden><div class="in"><div><div id="pt"></div><div id="ps"></div></div>
 <div class="bt"><button id="pv" type="button"></button><button id="bk" type="button">−15</button><button id="pp" type="button"></button><button id="fw" type="button">+15</button><button id="nx" type="button"></button><button id="sp" type="button"></button></div>
 <div class="sk"><span id="now">0:00</span><input id="sk" type="range" min="0" step="1" value="0"><span id="dur"></span></div><p id="er" hidden></p></div></div>
 <script>
 {
-const CFG={"base":"https://anandavihari69.github.io/Kovida_Sadhana/audio/","ext":"mp3","dl":1}, TREE=[{"id":"samasa","sa":"समासाः","te":"సమాసాలు","en":"Compounds","subs":[{"id":"samasa/parichaya","sa":"परिचयः, सामान्यनियमाः","te":"పరిచయం, సాధారణ నియమాలు","en":"Introduction and general rules"},{"id":"samasa/tatpurusha","sa":"तत्पुरुषः","te":"తత్పురుషం","en":"Tatpuruṣa"},{"id":"samasa/karmadharaya","sa":"कर्मधारयः","te":"కర్మధారయం","en":"Karmadhāraya"},{"id":"samasa/dvigu","sa":"द्विगुः","te":"ద్విగువు","en":"Dvigu"},{"id":"samasa/dvandva","sa":"द्वन्द्वः","te":"ద్వంద్వం","en":"Dvandva"},{"id":"samasa/bahuvrihi","sa":"बहुव्रीहिः","te":"బహువ్రీహి","en":"Bahuvrīhi"},{"id":"samasa/avyayibhava","sa":"अव्ययीभावः","te":"అవ్యయీభావం","en":"Avyayībhāva"},{"id":"samasa/nirnaya","sa":"समासनिर्णयः, दीर्घसमासाः","te":"సమాస నిర్ణయం, పెద్ద సమాసాలు","en":"Deciding the samāsa, long compounds"}]},{"id":"taddhita","sa":"तद्धिताः","te":"తద్ధితాలు","en":"Taddhita words","subs":[{"id":"taddhita/parichaya","sa":"परिचयः, आदिवृद्धिः","te":"పరిచయం, ఆదివృద్ధి","en":"Introduction, ādivṛddhi"},{"id":"taddhita/apatya","sa":"अपत्यार्थकाः","te":"అపత్యార్థకాలు","en":"Descendant of"},{"id":"taddhita/sambandha","sa":"सम्बन्धार्थकाः","te":"సంబంధార్థకాలు","en":"Belonging to"},{"id":"taddhita/bhava","sa":"भावार्थकाः","te":"భావార్థకాలు","en":"Abstract nouns"},{"id":"taddhita/matup","sa":"मत्वर्थीयाः","te":"మత్వర్థీయాలు","en":"Possessing"},{"id":"taddhita/tarap","sa":"तरप्-तमप्","te":"తరప్ – తమప్","en":"Tarap and tamap"}]},{"id":"nijanta","sa":"णिजन्ताः","te":"ణిజంతాలు","en":"Causal verbs","subs":[{"id":"nijanta/nic","sa":"णिच्-प्रत्ययः","te":"ణిచ్ ప్రత్యయం","en":"The suffix ṇic"}]},{"id":"sannanta","sa":"सन्नन्ताः","te":"సన్నంతాలు","en":"Desiderative verbs","subs":[{"id":"sannanta/san","sa":"सन्-प्रत्ययः (इच्छार्थे)","te":"సన్ ప్రత్యయం (ఇచ్ఛార్థం)","en":"The suffix san (wishing to)"}]},{"id":"natva","sa":"णत्वम्","te":"ణత్వం","en":"Changing n to ṇ","subs":[{"id":"natva/natva","sa":"णत्वविधिः","te":"ణత్వ విధి","en":"The ṇatva rule"}]},{"id":"chandas","sa":"छन्दः","te":"ఛందస్సు","en":"Metre","subs":[{"id":"chandas/gana","sa":"लघुगुरू, गणाः","te":"లఘు గురువులు, గణాలు","en":"Laghu, guru and gaṇas"},{"id":"chandas/vrtta","sa":"वृत्तानि","te":"వృత్తాలు","en":"The metres"}]},{"id":"alankara","sa":"अलङ्काराः","te":"అలంకారాలు","en":"Figures of speech","subs":[{"id":"alankara/parichaya","sa":"परिचयः, शब्दालङ्काराः","te":"పరిచయం, శబ్దాలంకారాలు","en":"Introduction, figures of sound"},{"id":"alankara/artha","sa":"अर्थालङ्काराः","te":"అర్థాలంకారాలు","en":"Figures of meaning"}]},{"id":"shloka","sa":"श्लोकाः","te":"శ్లోకాలు","en":"Verses","subs":[{"id":"shloka/subh","sa":"सुभाषितानि (अन्वयार्थः, तात्पर्यम्)","te":"సుభాషితాలు (అన్వయార్థం, తాత్పర్యం)","en":"Subhāṣitas: word meanings and purport"},{"id":"shloka/raghu","sa":"रघुवंशम् (पदविभागः, अन्वयरचना)","te":"రఘువంశం (పదవిభాగం, అన్వయరచన)","en":"Raghuvaṃśa: splitting words and prose order"}]},{"id":"sukti","sa":"सूक्तयः","te":"సూక్తులు","en":"Wise sayings","subs":[{"id":"sukti/sukti","sa":"सूक्तिसङ्ग्रहः","te":"సూక్తుల సంగ్రహం","en":"Collection of sūktis"}]},{"id":"rachana","sa":"रचना","te":"రచన","en":"Composition","subs":[{"id":"rachana/prabandha","sa":"प्रबन्धः","te":"వ్యాసం","en":"Essay"},{"id":"rachana/patra","sa":"पत्रलेखनम्","te":"లేఖా రచన","en":"Letter writing"}]}], ITEMS=[{"sub":"samasa/parichaya","id":"parichaya-c1-samasa-sandhi-and-vigraha","c":1,"l":1,"sa":"समासः, सन्धिः, विग्रहवाक्यम्","te":"సమాసం అంటే ఏమిటి, సంధికి తేడా, విగ్రహవాక్యం","en":"What a samāsa is, how it differs from sandhi, the vigraha","d":725},
+const CFG={"base":"https://anandavihari69.github.io/Kovida_Sadhana/audio/","ext":"mp3","dl":1,"pwa":1}, TREE=[{"id":"samasa","sa":"समासाः","te":"సమాసాలు","en":"Compounds","subs":[{"id":"samasa/parichaya","sa":"परिचयः, सामान्यनियमाः","te":"పరిచయం, సాధారణ నియమాలు","en":"Introduction and general rules"},{"id":"samasa/tatpurusha","sa":"तत्पुरुषः","te":"తత్పురుషం","en":"Tatpuruṣa"},{"id":"samasa/karmadharaya","sa":"कर्मधारयः","te":"కర్మధారయం","en":"Karmadhāraya"},{"id":"samasa/dvigu","sa":"द्विगुः","te":"ద్విగువు","en":"Dvigu"},{"id":"samasa/dvandva","sa":"द्वन्द्वः","te":"ద్వంద్వం","en":"Dvandva"},{"id":"samasa/bahuvrihi","sa":"बहुव्रीहिः","te":"బహువ్రీహి","en":"Bahuvrīhi"},{"id":"samasa/avyayibhava","sa":"अव्ययीभावः","te":"అవ్యయీభావం","en":"Avyayībhāva"},{"id":"samasa/nirnaya","sa":"समासनिर्णयः, दीर्घसमासाः","te":"సమాస నిర్ణయం, పెద్ద సమాసాలు","en":"Deciding the samāsa, long compounds"}]},{"id":"taddhita","sa":"तद्धिताः","te":"తద్ధితాలు","en":"Taddhita words","subs":[{"id":"taddhita/parichaya","sa":"परिचयः, आदिवृद्धिः","te":"పరిచయం, ఆదివృద్ధి","en":"Introduction, ādivṛddhi"},{"id":"taddhita/apatya","sa":"अपत्यार्थकाः","te":"అపత్యార్థకాలు","en":"Descendant of"},{"id":"taddhita/sambandha","sa":"सम्बन्धार्थकाः","te":"సంబంధార్థకాలు","en":"Belonging to"},{"id":"taddhita/bhava","sa":"भावार्थकाः","te":"భావార్థకాలు","en":"Abstract nouns"},{"id":"taddhita/matup","sa":"मत्वर्थीयाः","te":"మత్వర్థీయాలు","en":"Possessing"},{"id":"taddhita/tarap","sa":"तरप्-तमप्","te":"తరప్ – తమప్","en":"Tarap and tamap"}]},{"id":"nijanta","sa":"णिजन्ताः","te":"ణిజంతాలు","en":"Causal verbs","subs":[{"id":"nijanta/nic","sa":"णिच्-प्रत्ययः","te":"ణిచ్ ప్రత్యయం","en":"The suffix ṇic"}]},{"id":"sannanta","sa":"सन्नन्ताः","te":"సన్నంతాలు","en":"Desiderative verbs","subs":[{"id":"sannanta/san","sa":"सन्-प्रत्ययः (इच्छार्थे)","te":"సన్ ప్రత్యయం (ఇచ్ఛార్థం)","en":"The suffix san (wishing to)"}]},{"id":"natva","sa":"णत्वम्","te":"ణత్వం","en":"Changing n to ṇ","subs":[{"id":"natva/natva","sa":"णत्वविधिः","te":"ణత్వ విధి","en":"The ṇatva rule"}]},{"id":"chandas","sa":"छन्दः","te":"ఛందస్సు","en":"Metre","subs":[{"id":"chandas/gana","sa":"लघुगुरू, गणाः","te":"లఘు గురువులు, గణాలు","en":"Laghu, guru and gaṇas"},{"id":"chandas/vrtta","sa":"वृत्तानि","te":"వృత్తాలు","en":"The metres"}]},{"id":"alankara","sa":"अलङ्काराः","te":"అలంకారాలు","en":"Figures of speech","subs":[{"id":"alankara/parichaya","sa":"परिचयः, शब्दालङ्काराः","te":"పరిచయం, శబ్దాలంకారాలు","en":"Introduction, figures of sound"},{"id":"alankara/artha","sa":"अर्थालङ्काराः","te":"అర్థాలంకారాలు","en":"Figures of meaning"}]},{"id":"shloka","sa":"श्लोकाः","te":"శ్లోకాలు","en":"Verses","subs":[{"id":"shloka/subh","sa":"सुभाषितानि (अन्वयार्थः, तात्पर्यम्)","te":"సుభాషితాలు (అన్వయార్థం, తాత్పర్యం)","en":"Subhāṣitas: word meanings and purport"},{"id":"shloka/raghu","sa":"रघुवंशम् (पदविभागः, अन्वयरचना)","te":"రఘువంశం (పదవిభాగం, అన్వయరచన)","en":"Raghuvaṃśa: splitting words and prose order"}]},{"id":"sukti","sa":"सूक्तयः","te":"సూక్తులు","en":"Wise sayings","subs":[{"id":"sukti/sukti","sa":"सूक्तिसङ्ग्रहः","te":"సూక్తుల సంగ్రహం","en":"Collection of sūktis"}]},{"id":"rachana","sa":"रचना","te":"రచన","en":"Composition","subs":[{"id":"rachana/prabandha","sa":"प्रबन्धः","te":"వ్యాసం","en":"Essay"},{"id":"rachana/patra","sa":"पत्रलेखनम्","te":"లేఖా రచన","en":"Letter writing"}]}], ITEMS=[{"sub":"samasa/parichaya","id":"parichaya-c1-samasa-sandhi-and-vigraha","c":1,"l":1,"sa":"समासः, सन्धिः, विग्रहवाक्यम्","te":"సమాసం అంటే ఏమిటి, సంధికి తేడా, విగ్రహవాక్యం","en":"What a samāsa is, how it differs from sandhi, the vigraha","d":725},
 {"sub":"samasa/parichaya","id":"parichaya-c1-pratipadika-and-case-endings","c":1,"l":1,"sa":"प्रातिपदिकं विभक्तिः च","te":"ప్రాతిపదికాలే ఎందుకు కలుస్తాయి, విభక్తులు","en":"Why only the stems join, and the case endings","d":338},
 {"sub":"samasa/parichaya","id":"parichaya-c1-definition-and-recap","c":1,"l":1,"sa":"समासलक्षणम्","te":"సమాస లక్షణం, పునశ్చరణ","en":"The definition of samāsa, and recap","d":94},
 {"sub":"samasa/parichaya","id":"parichaya-c2-what-a-samasa-is-sentences","c":2,"l":1,"sa":"समस्तपदानि वाक्येषु","te":"వాక్యాలలో సమస్తపదాలు","en":"Compounds in sentences","d":589},
@@ -328,8 +334,13 @@ const I={play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><
  dl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m-5-4 5 5 5-5M5 20h14"/></svg>'};
 const clk=s=>{s=Math.max(0,Math.floor(s||0));const h=Math.floor(s/3600),m=Math.floor(s%3600/60);return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(s%60).padStart(2,'0')};
 const sum=L=>L.reduce((a,x)=>a+x.d,0);
-const len=s=>{const m=Math.max(1,Math.round(s/60)),h=Math.floor(m/60),r=m%60;return h?`${h} ${T('గం','h')}${r?` ${r} ${T('ని','min')}`:''}`:`${m} ${T('ని','min')}`};
+const len=s=>{const m=Math.max(1,Math.round(s/60)),h=Math.floor(m/60),r=m%60;return h?`${h}\u00a0${T('గం','h')}${r?`\u00a0${r}\u00a0${T('ని','min')}`:''}`:`${m}\u00a0${T('ని','min')}`};
 const G={ex:['अभ्यासाः','అభ్యాసాలు','Exercises'],sm:['श्लोकेषु समासाः','శ్లోకాలలో సమాసాలు','Samāsas in the ślokas']};
+const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${p}</svg>`;
+const LINKS=[
+{u:'https://anandavihari69.github.io/Kovida_Sadhana/',a:'Kovida Sadhana',sa:'कोविदसाधना',te:'కోవిద పరీక్షకు చదవడానికి యాప్: అంశాల వారీగా పాఠాలు, శ్లోకాలు, పాత ప్రశ్నపత్రాలు, నిఘంటువు.',en:'An app to study for the Kovida exam: lessons by topic, ślokas, old question papers and a dictionary.',i:ic('<path d="M12 6c-2-1.600-5-2-8.500-2v14c3.500 0 6.500.400 8.500 2 2-1.600 5-2 8.500-2V4C17 4 14 4.400 12 6zM12 6v14"/>')},
+{u:'https://anandobrahma.org/',a:'anandObrahma.org',sa:'आनन्दो ब्रह्म',te:'ఉచిత సంస్కృత తరగతులు, శిబిరాలు నిర్వహించే హైదరాబాద్ సంస్కృత భారతి కార్యకర్తల వెబ్‌సైట్.',en:'The website of Samskrita Bharati volunteers in Hyderabad who hold free Sanskrit classes and camps.',i:ic('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/>')},
+{u:'https://www.youtube.com/@anandObrahmaSamskritam',a:'@anandObrahmaSamskritam',sa:'आनन्दो ब्रह्म – संस्कृतम्',te:'ఆనందో బ్రహ్మ యూట్యూబ్ ఛానల్.',en:'The AnandOBrahma YouTube channel.',i:ic('<rect x="2.500" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/>')}];
 /* Search ignores accents and spelling habits: tritiya = tṛtīyā, shloka = śloka */
 const norm=s=>s.toLowerCase().replace(/ṛ/g,'ri').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/sh/g,'s').replace(/ch/g,'c').replace(/aa/g,'a').replace(/ee/g,'i').replace(/oo/g,'u');
 for(const x of ITEMS){const g=TREE.find(t=>t.subs.some(s=>s.id===x.sub)),s=g.subs.find(s=>s.id===x.sub);x.s=s;x.f=norm([x.sa,x.te,x.en,g.sa,g.te,g.en,s.sa,s.te,s.en,s.id,'class '+x.c,'తరగతి','lesson '+x.l,'పాఠం','पाठः',x.g?G[x.g].join(' '):''].join(' '));}
@@ -346,9 +357,10 @@ function rows(){document.querySelectorAll('.r').forEach(e=>{const f=e.contains(d
 function text(){document.documentElement.lang=lang==='e'?'en':'te';$('lt').setAttribute('aria-pressed',lang!=='e');$('le').setAttribute('aria-pressed',lang==='e');
  $('lead').textContent=T(`కోవిద తరగతులు, అంశాల వారీగా వినడానికి. ${ITEMS.length} భాగాలు, మొత్తం ${Math.round(sum(ITEMS)/3600)} గంటలు.`,`The Kovida classes, arranged by topic for listening. ${ITEMS.length} parts, about ${Math.round(sum(ITEMS)/3600)} hours.`);
  $('who').innerHTML='<b>श्रीविद्या पञ्चाग्नुल</b>'+T('శిక్షిక: శ్రీవిద్య పంచాగ్నుల','Teacher: Śrīvidyā Pañcāgnula');
- $('q').placeholder=T('వెతకండి: తత్పురుష, class 14…','Search: tatpurusha, class 14…');$('q').setAttribute('aria-label',T('వెతకండి','Search'));
- $('nav').setAttribute('aria-label',T('అంశాలు','Topics'));$('nav').innerHTML=TREE.map(g=>`<a href="#${g.id}">${esc(g.sa)}<small>${len(sum(ITEMS.filter(x=>g.subs.includes(x.s))))}</small></a>`).join('');
- $('foot').innerHTML=`<p>${T('శిక్షిక: శ్రీవిద్య పంచాగ్నుల.','Teacher: Śrīvidyā Pañcāgnula.')}</p><p>${T('విద్యార్థుల సందేహాల భాగాలు, పొడవైన నిశ్శబ్దాలు తీసివేశాం. విన్న చోటు ఈ ఫోన్ లేదా కంప్యూటర్‌లోనే గుర్తుంటుంది.','Students’ doubts and long silences are left out. Your place is remembered on this phone or computer only.')}</p><p>${T('చదవడానికి','To read the lessons')}: <a href="https://anandavihari69.github.io/Kovida_Sadhana/">कोविदसाधना</a></p>`;
+ $('q').placeholder=innerWidth<600?T('వెతకండి…','Search…'):T('వెతకండి: తత్పురుష, class 14…','Search: tatpurusha, class 14…');$('q').setAttribute('aria-label',T('వెతకండి','Search'));
+ $('nav').setAttribute('aria-label',T('అంశాలు','Topics'));$('nav').innerHTML=TREE.map(g=>`<a href="#${g.id}">${esc(g.sa)}<small>${len(sum(ITEMS.filter(x=>g.subs.includes(x.s))))}</small></a>`).join('')+`<a href="#more">अधिकम्<small>${T('ఇతర లింకులు','Links')}</small></a>`;
+ $('more').innerHTML=`<h2>अधिकविवरणाय<small>${T('మరింత సమాచారం కోసం','For more information')}</small></h2><ul>${LINKS.map(l=>`<li><a href="${l.u}" target="_blank" rel="noopener">${l.i}<b>${l.sa}</b><span>${T(l.te,l.en)}</span><i>${l.a}</i></a></li>`).join('')}</ul>`;
+ $('foot').innerHTML=`<p>${T('శిక్షిక: శ్రీవిద్య పంచాగ్నుల.','Teacher: Śrīvidyā Pañcāgnula.')}</p><p>${T('విద్యార్థుల సందేహాల భాగాలు, పొడవైన నిశ్శబ్దాలు తీసివేశాం. విన్న చోటు ఈ ఫోన్ లేదా కంప్యూటర్‌లోనే గుర్తుంటుంది.','Students’ doubts and long silences are left out. Your place is remembered on this phone or computer only.')}</p>`;
  [['pv',T('ముందు భాగం','Previous part')],['bk',T('15 సెకన్లు వెనక్కి','Back 15 seconds')],['fw',T('15 సెకన్లు ముందుకి','Forward 15 seconds')],['nx',T('తర్వాతి భాగం','Next part')],['sp',T('వేగం','Speed')],['sk',T('స్థానం','Position')]].forEach(([i,l])=>$(i).setAttribute('aria-label',l));go();}
 function go(){const l=by(ls('last'));$('go').innerHTML=(playing()?I.pause:I.play)+`<span>${playing()?T('ఆపండి','Pause'):l?T('ఆపిన చోటి నుంచి వినండి','Continue listening'):T('మొదటి నుంచి వినండి','Listen from the beginning')}</span>`;}
 function bar(){const x=by(cur);$('pl').hidden=!x;document.body.classList.toggle('on',!!x);go();if(!x)return;const i=ITEMS.indexOf(x);
@@ -373,10 +385,17 @@ $('go').onclick=()=>play(cur||(by(ls('last'))||ITEMS[0]).id);$('pp').onclick=()=
 $('sp').onclick=()=>{const R=[1,1.25,1.5,1.75,2,.75];rate=R[(R.indexOf(rate)+1)%R.length];ls('rate',rate);A.defaultPlaybackRate=A.playbackRate=rate;bar()};
 $('sk').oninput=e=>{if(seek!=null)seek=+e.target.value;else A.currentTime=+e.target.value;tick()};
 $('q').oninput=()=>{list();if(scrollY>$('nav').offsetTop)scrollTo(0,document.querySelector('.main').offsetTop-70)};
-const setL=l=>{lang=l;ls('lang',l);text();list();bar()};$('lt').onclick=()=>setL('t');$('le').onclick=()=>setL('e');
+const how=()=>{$('ins').textContent=T('యాప్‌గా ఇన్‌స్టాల్ చేయండి','Install as an app');$('how').textContent=T('కింద లేదా పైన ఉన్న Share గుర్తు నొక్కి, “Add to Home Screen” ఎంచుకోండి.','Tap the Share icon, then choose “Add to Home Screen”.')};how();
+const setL=l=>{lang=l;ls('lang',l);text();how();list();bar()};$('lt').onclick=()=>setL('t');$('le').onclick=()=>setL('e');
 if('mediaSession'in navigator)[['play',()=>start()],['pause',()=>A.pause()],['seekbackward',()=>skip(-15)],['seekforward',()=>skip(15)],['previoustrack',()=>step(-1)],['nexttrack',()=>step(1)]].forEach(([k,f])=>{try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}});
 const hash=()=>{const h=location.hash.slice(1),e=h&&$(h);if(e){if(e.tagName==='DETAILS')e.open=true;e.scrollIntoView()}};
 addEventListener('hashchange',hash);addEventListener('pagehide',save);
+/* Install as an app. Chrome and Edge offer a prompt; iPhones and iPads need Share > Add to Home Screen. */
+if(CFG.pwa){let ask=null;const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone,ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;$('ins').hidden=false});addEventListener('appinstalled',()=>{$('ins').hidden=$('how').hidden=true});
+ if(ios&&!app)$('ins').hidden=false;
+ $('ins').onclick=async()=>{if(ask){const a=ask;ask=null;a.prompt();await a.userChoice;$('ins').hidden=true}else{$('how').hidden=!$('how').hidden;how()}};
+ if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});}
 text();list();bar();hash();
 }
 </script></body></html>
